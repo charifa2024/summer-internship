@@ -1,0 +1,8 @@
+# Always use the light theme: the dashboard's custom styling is designed for it,
+# and visitors in dark mode would otherwise see black tables and menus.
+[theme]
+base = "light"
+primaryColor = "#5c3198"
+backgroundColor = "#f6f4f9"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#18151d"
